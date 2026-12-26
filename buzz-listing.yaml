@@ -40,14 +40,14 @@ setup:
       Install Muse Code (`curl -fsSL https://dev.meta.ai/install.sh | bash`),
       verify `muse --version` is 1.5.5 or newer (which includes native `muse acp`),
       and sign in with `muse login`.
-  - title: Install Muse Code for Buzz
+  - title: Install Muse for Buzz
     detail: >-
       In Buzz Desktop, open **Settings → Plugins → Manage plugins → Add**, enter
       this plugin's GitHub repository (or choose **Browse** for a local checkout),
-      review the requested process, file, and MCP access, and enable **Muse Code**.
-  - title: Create a Muse Code agent
+      review the requested process, file, and MCP access, and enable **Muse**.
+  - title: Create a Muse agent
     detail: >-
-      Open **Agents → New agent**, pick **Muse Code** under **Local**, choose a
+      Open **Agents → New agent**, pick **Muse** under **Local**, choose a
       model, reasoning effort, workspace, and safety posture, then mention the
       agent in any chat or channel.
 links:

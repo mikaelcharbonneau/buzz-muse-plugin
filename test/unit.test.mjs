@@ -271,7 +271,13 @@ test("built plugin.js exports valid Buzz Plugin API v1 module and registers clea
   let registered = null;
   let cleanup = null;
   const ctx = {
-    react: { createElement: () => null, useEffect: () => {}, useId: () => "id", useState: (v) => [v, () => {}], useSyncExternalStore: () => 0 },
+    react: {
+      createElement: (type, props, ...children) => ({ type, props, children }),
+      useEffect: () => {},
+      useId: () => ":r0:",
+      useState: (v) => [v, () => {}],
+      useSyncExternalStore: () => 0,
+    },
     host: {
       spawn: async () => {},
       serveMcp: async () => {},
@@ -301,7 +307,13 @@ test("built plugin.js exports valid Buzz Plugin API v1 module and registers clea
   mod.apply(ctx);
   assert.ok(registered);
   assert.equal(registered.id, "muse");
-  assert.equal(registered.title, "Muse Code");
+  assert.equal(registered.title, "Muse");
+  const iconEl = registered.icon({ size: 20 });
+  assert.equal(iconEl.type, "svg");
+  assert.equal(iconEl.props.viewBox, "0 0 24 24");
+  assert.equal(iconEl.children[0].type, "defs");
+  assert.equal(iconEl.children[1].type, "path");
+  assert.match(iconEl.children[1].props.fill, /^url\(#muse-logo-/);
   assert.equal(registered.resumes, true);
   assert.equal(registered.supportsGuardedWake, true);
   assert.equal(typeof registered.sessionControls.run, "function");

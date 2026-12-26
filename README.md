@@ -1,6 +1,6 @@
-# Muse Code for Buzz
+# Muse for Buzz
 
-<p><img src="icon.png" alt="Muse Code for Buzz icon" width="96" height="96" /></p>
+<p><img src="icon.png" alt="Muse for Buzz icon" width="96" height="96" /></p>
 
 Run local [Meta Muse Code](https://dev.meta.ai) agents in [Buzz](https://buzz.xyz) Desktop over native ACP (`muse acp`, CLI v1.5.5+) using your Muse subscription—with **no third-party ACP adapter** and **no API key required**.
 
@@ -30,15 +30,15 @@ Run local [Meta Muse Code](https://dev.meta.ai) agents in [Buzz](https://buzz.xy
 
 ### From GitHub or the Community Marketplace
 
-1. Open **Buzz Desktop** → **Settings → Plugins → Community Marketplace** and install **Muse Code** (or open **Settings → Plugins → Manage plugins → Add → Git repository**).
+1. Open **Buzz Desktop** → **Settings → Plugins → Community Marketplace** and install **Muse** (or open **Settings → Plugins → Manage plugins → Add → Git repository**).
 2. If adding directly from Git, enter `https://github.com/mikaelcharbonneau/buzz-muse-plugin`, branch `main`, Folder blank.
-3. Click **Find**, review the requested process, file, and MCP access, and install + enable **Muse Code**.
+3. Click **Find**, review the requested process, file, and MCP access, and install + enable **Muse**.
 
 ### From a local checkout
 
 1. Open **Buzz Desktop** → **Settings → Plugins → Manage plugins → Add → Browse**.
 2. Select this repository root folder (contains `manifest.json` and built `plugin.js`).
-3. Review the declared `muse` process, file, and MCP access, then install and enable **Muse Code**.
+3. Review the declared `muse` process, file, and MCP access, then install and enable **Muse**.
 
 ## Verifying & updating the marketplace listing
 

@@ -1,6 +1,6 @@
 {
   "id": "io.github.mikaelcharbonneau.muse-code",
-  "name": "Muse Code",
+  "name": "Muse",
   "apiVersion": 1,
   "minBuzzVersion": "1.0.21",
   "description": "Run local Meta Muse Code (muse acp) agents in Buzz using your Muse subscription, with inline images, compaction, safety controls, usage tracking, and Buzz MCP tools.",

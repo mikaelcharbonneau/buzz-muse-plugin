@@ -1,7 +1,7 @@
 // Configuration, validation, launch argument construction, and permission policy
 // for the Muse Code Buzz plugin.
 
-export const PLUGIN_NAME = "Muse Code";
+export const PLUGIN_NAME = "Muse";
 export const TYPE_ID = "muse";
 export const STORAGE_PREFIX = "io.github.mikaelcharbonneau.muse-code.v1";
 

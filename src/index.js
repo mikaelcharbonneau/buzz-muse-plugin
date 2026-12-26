@@ -110,7 +110,7 @@ export function apply(ctx) {
     protectionUnavailable: `${PLUGIN_NAME} executes tools inside Muse Code and does not support Buzz protected-agent containment.`,
     readFile: (agent, path, signal) => {
       signal?.throwIfAborted();
-      if (agent?.protection) throw new MuseError("Protected agents are not supported by Muse Code.");
+      if (agent?.protection) throw new MuseError("Protected agents are not supported by Muse.");
       return host.readFile(path, { cwd: normalizeConfig(agent?.config).workspace.trim() });
     },
     run: (delivery) => runtime.run(delivery),
