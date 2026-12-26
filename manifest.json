@@ -1,0 +1,34 @@
+{
+  "id": "community.muse-code",
+  "name": "Muse Code",
+  "apiVersion": 1,
+  "minBuzzVersion": "1.0.21",
+  "description": "Run local Meta Muse Code (muse acp) agents in Buzz using your Muse subscription, with inline images, compaction, safety controls, usage tracking, and Buzz MCP tools.",
+  "updates": {
+    "defaultEnabled": true
+  },
+  "discovery": {
+    "category": "agents",
+    "tags": [
+      "muse",
+      "muse-code",
+      "meta",
+      "acp",
+      "coding-agents"
+    ]
+  },
+  "host": {
+    "files": true,
+    "mcp": true,
+    "processes": [
+      {
+        "id": "muse",
+        "program": "muse",
+        "args": [
+          "acp"
+        ],
+        "agentEnv": true
+      }
+    ]
+  }
+}

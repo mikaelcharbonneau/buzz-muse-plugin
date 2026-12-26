@@ -1,0 +1,17 @@
+{
+  "name": "buzz-muse-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Buzz Desktop plugin for Meta Muse Code over native ACP (muse acp)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/unit.test.mjs",
+    "test:live": "node --test test/live-muse.test.mjs",
+    "check": "npm run build && npm test && node scripts/audit.mjs"
+  }
+}

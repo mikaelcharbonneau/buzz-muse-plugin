@@ -1,0 +1,55 @@
+tagline: Run Meta Muse Code agents locally in Buzz with your Muse subscription
+description: |
+  **Muse Code for Buzz** connects Meta's official [Muse Code](https://dev.meta.ai)
+  CLI (`muse acp`, v1.5.5+) directly to Buzz Desktop as a first-class local agent
+  harness—with no third-party adapter and no separate API key required.
+
+  - **Uses your Muse login:** Runs the genuine `muse` binary signed in on your
+    machine (`muse login`), or honors `META_API_KEY` from your Buzz agent
+    environment variables when you prefer API-key billing.
+  - **Models & reasoning effort:** Dynamically discovers models from `muse acp`
+    (`muse-wonder-1.0`, `muse-spark-1.3`, `muse-ember-1.1`, etc.) and adds a
+    **Reasoning effort** selector (`low` through `ultra`) wired through Muse's
+    native `-c reasoning_effort` configuration.
+  - **Full Buzz MCP tools:** Passes `--trust-workspace` so Muse connects cleanly
+    to Buzz's loopback HTTP MCP server for reading threads, searching channels,
+    editing canvases, managing memory, and replying as its own identity.
+  - **Inline images & text attachments:** Forwards Buzz chat images and small
+    text files inline into Muse sessions alongside saved disk paths.
+  - **Compaction, resume & Attention:** Supports Buzz **Stop** (`session/cancel`),
+    **Compact** (`/compact`), **New session**, conversation resume across
+    restarts, Buzz **Attention** timers/watches, live + saved **Activity**
+    transcripts, and **Usage** tracking from Muse's token and cost updates.
+  - **Per-agent safety & sandbox controls:** Configure Muse's approval mode
+    (`onRequest`, `allowAll`, `promptUnmatched`, `denyUnmatched`), OS sandbox
+    network posture (`proxy-only`, `restricted`, `enabled`, or disabled), and
+    quick toggles for workspace edits, shell execution, and read-only agents.
+
+  Muse Code runs locally on your computer with your OS user's permissions, so
+  Buzz protected-agent containment is not supported.
+category: agents
+tags:
+  - muse
+  - muse-code
+  - meta
+  - acp
+  - coding-agents
+setup:
+  - title: Install and sign in to Muse Code (v1.5.5+)
+    detail: >-
+      Install Muse Code (`curl -fsSL https://dev.meta.ai/install.sh | bash`),
+      verify `muse --version` is 1.5.5 or newer (which includes native `muse acp`),
+      and sign in with `muse login`.
+  - title: Install Muse Code for Buzz
+    detail: >-
+      In Buzz Desktop, open **Settings → Plugins → Manage plugins → Add**, enter
+      this plugin's GitHub repository (or choose **Browse** for a local checkout),
+      review the requested process, file, and MCP access, and enable **Muse Code**.
+  - title: Create a Muse Code agent
+    detail: >-
+      Open **Agents → New agent**, pick **Muse Code** under **Local**, choose a
+      model, reasoning effort, workspace, and safety posture, then mention the
+      agent in any chat or channel.
+links:
+  docs: https://github.com/OWNER/buzz-muse-plugin#readme
+  support: https://github.com/OWNER/buzz-muse-plugin/issues
