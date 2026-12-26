@@ -30,6 +30,7 @@ const REPLY_TOOL_NAMES = new Set([
   "send_message",
   "send_diff",
   "reply",
+  "reply_in_subthread",
   "edit",
   "react",
   "post_message",
