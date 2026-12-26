@@ -4,7 +4,7 @@
 
 Run local [Meta Muse Code](https://dev.meta.ai) agents in [Buzz](https://buzz.xyz) Desktop over native ACP (`muse acp`, CLI v1.5.5+) using your Muse subscription—with **no third-party ACP adapter** and **no API key required**.
 
-> Independent community plugin (`community.muse-code`). Not affiliated with, sponsored by, or endorsed by Meta or Block.
+> Independent community plugin (`io.github.mikaelcharbonneau.muse-code`). Not affiliated with, sponsored by, or endorsed by Meta or Block.
 
 ## Features
 
@@ -28,33 +28,32 @@ Run local [Meta Muse Code](https://dev.meta.ai) agents in [Buzz](https://buzz.xy
 
 ## Installation
 
-### From a local checkout (right now)
+### From GitHub or the Community Marketplace
+
+1. Open **Buzz Desktop** → **Settings → Plugins → Community Marketplace** and install **Muse Code** (or open **Settings → Plugins → Manage plugins → Add → Git repository**).
+2. If adding directly from Git, enter `https://github.com/mikaelcharbonneau/buzz-muse-plugin`, branch `main`, Folder blank.
+3. Click **Find**, review the requested process, file, and MCP access, and install + enable **Muse Code**.
+
+### From a local checkout
 
 1. Open **Buzz Desktop** → **Settings → Plugins → Manage plugins → Add → Browse**.
 2. Select this repository root folder (contains `manifest.json` and built `plugin.js`).
 3. Review the declared `muse` process, file, and MCP access, then install and enable **Muse Code**.
 
-### From GitHub (once published)
+## Verifying & updating the marketplace listing
 
-1. Open **Settings → Plugins → Manage plugins → Add → Git repository**.
-2. Enter your public GitHub repository URL (`https://github.com/<owner>/buzz-muse-plugin`), branch `main`, Folder blank.
-3. Click **Find**, review the requested access, and install + enable **Muse Code**.
-
-## Publishing to the Buzz Community Marketplace
-
-1. Push this repository to a public GitHub repo and update the two placeholder `OWNER` links in [`buzz-listing.yaml`](./buzz-listing.yaml).
-2. Run the local check suite:
+1. Run the local check suite:
    ```sh
    npm run check
    npm run test:live
    ```
-3. Run the official [`block/buzz-plugins`](https://github.com/block/buzz-plugins) checker against your checkout:
+2. Run the official [`block/buzz-plugins`](https://github.com/block/buzz-plugins) checker against your checkout:
    ```sh
    pnpm run check-plugin /path/to/buzz-muse-plugin
    ```
-4. Submit a PR adding one line to `block/buzz-plugins/sources.txt` (or use their **List a plugin** issue template):
+3. Listing line in `block/buzz-plugins/sources.txt`:
    ```text
-   https://github.com/<owner>/buzz-muse-plugin main
+   https://github.com/mikaelcharbonneau/buzz-muse-plugin main
    ```
 
 ## Security & permissions

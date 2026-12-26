@@ -3,7 +3,7 @@
 
 export const PLUGIN_NAME = "Muse Code";
 export const TYPE_ID = "muse";
-export const STORAGE_PREFIX = "community.muse-code.v1";
+export const STORAGE_PREFIX = "io.github.mikaelcharbonneau.muse-code.v1";
 
 export const DEFAULT_WORKSPACE = "~/.buzz";
 

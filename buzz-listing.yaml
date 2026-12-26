@@ -51,5 +51,5 @@ setup:
       model, reasoning effort, workspace, and safety posture, then mention the
       agent in any chat or channel.
 links:
-  docs: https://github.com/OWNER/buzz-muse-plugin#readme
-  support: https://github.com/OWNER/buzz-muse-plugin/issues
+  docs: https://github.com/mikaelcharbonneau/buzz-muse-plugin#readme
+  support: https://github.com/mikaelcharbonneau/buzz-muse-plugin/issues

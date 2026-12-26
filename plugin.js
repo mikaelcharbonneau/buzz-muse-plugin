@@ -7,7 +7,7 @@
 
 const PLUGIN_NAME = "Muse Code";
 const TYPE_ID = "muse";
-const STORAGE_PREFIX = "community.muse-code.v1";
+const STORAGE_PREFIX = "io.github.mikaelcharbonneau.muse-code.v1";
 
 const DEFAULT_WORKSPACE = "~/.buzz";
 
